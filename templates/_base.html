@@ -12,7 +12,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <link rel="shortcut icon" href="/static/img/favicon.png" type="image/png">
     <link rel="stylesheet" href="/static/css/style.css">
-    <title>{{ app_title }}{% if page_title %} :: {{ page_title }}{% endif %}</title>
+    <title>{{ app_title }}{% if page_title %} - {{ page_title }}{% endif %}</title>
 </head>
 
 <body class="bg-secondary d-flex flex-column min-vh-100">
@@ -41,7 +41,7 @@
                     <form class="order-2 order-md-1 w-100">
                         <div class="input-group">
                             <input class="form-control" type="text" placeholder="Procurar...">
-                            <button class="btn btn-secondary" type="button"><i class="bi bi-search"></i></button>
+                            <button class="btn btn-warning" type="button"><i class="bi bi-search"></i></button>
                         </div>
                     </form>
 
