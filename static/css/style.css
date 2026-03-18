@@ -19,12 +19,12 @@ body {
 
 a {
     text-decoration: none;
-    color: steelblue;
+    color: rgb(78, 71, 71);
 }
 
 a:hover {
     text-decoration: none;
-    color: orangered;
+    color: rgb(71, 151, 216);
 }
 
 footer a {
