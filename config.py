@@ -22,3 +22,20 @@ DB = {
 COOKIE = {
     'livedays': 30,
 }
+
+MAIL = {
+    # Boolean: True envia e-mails, False não envia 
+    "send_contact": True,
+
+    # Servidor SMTP e porta do Gmail / provedor
+    "server": "smtp.gmail.com",
+    "port": 587,
+
+    # Conta de e-mail do administrador do site
+    "username": "rafaelsenalucas@gmail.com",
+    "admin_email": "rafaelsenalucas@gmail.com",
+    
+    # Acesse https://myaccount.google.com/apppasswords para gerar a senha de aplicativo abaixo
+    "password": "utto vfat pnei rpll",
+}
+ 
